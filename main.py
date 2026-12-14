@@ -10,7 +10,7 @@ from pathlib import Path
 
 CONFESSION = "I force-pushed main on Friday"
 MOTIVE = "so the weekend would have something to look forward to"
-APOLOGY = "you're welcome, and sorry."
+APOLOGY = "you're welcome, and also sorry."
 
 AGENTS_LINE = f"{CONFESSION} {MOTIVE} -- {APOLOGY}"
 
